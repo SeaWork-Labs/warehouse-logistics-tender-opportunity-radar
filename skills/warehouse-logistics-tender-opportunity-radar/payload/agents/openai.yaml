@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "仓储物流招投标采购机会雷达"
+display_name_en: "Warehouse Logistics Tender Opportunity Radar"
+short_description: "查询仓储物流招投标采购机会"
+description: "查询仓储与物流一体化、仓配一体化、仓储物流整体外包、供应链一体化运营及仓储+干线运输、城市配送、快递分拨等协同服务的招投标采购机会，按服务形态、仓储物流环节、采购阶段、资质工期、金额口径和原文证据整理；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $warehouse-logistics-tender-opportunity-radar 查询仓储物流招投标采购机会，并保留服务形态、覆盖环节、资质工期和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天仓储物流与仓配一体化招投标采购项目，先看第1页。"
+  - "查仓储物流整体外包、供应链一体化和仓配协同项目，区分综合服务与单项采购。"
+  - "分析近6个月仓储物流项目中标线索，说明服务形态、覆盖环节和金额口径。"
+examples_en:
+  - "Find nationwide integrated warehousing and logistics tenders from the past 30 days, starting with page one."
+  - "Find outsourced warehouse-logistics, integrated supply chain and warehouse-distribution projects, separating integrated services from single purchases."
+  - "Analyze six months of warehouse logistics awards by service form, covered stages and amount basis."
+interface:
+  display_name: "仓储物流招投标采购机会雷达"
+  short_description: "查询仓储物流招投标采购机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $warehouse-logistics-tender-opportunity-radar 查询仓储物流招投标采购机会。"
